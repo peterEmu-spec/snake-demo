@@ -1,0 +1,3 @@
+/home/user/Strathmore/1styear/intro-to-programming/project-demos/snake-demo/build/CMakeFiles/SnakeGame.dir
+/home/user/Strathmore/1styear/intro-to-programming/project-demos/snake-demo/build/CMakeFiles/edit_cache.dir
+/home/user/Strathmore/1styear/intro-to-programming/project-demos/snake-demo/build/CMakeFiles/rebuild_cache.dir
