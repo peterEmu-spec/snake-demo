@@ -265,6 +265,8 @@ CMakeFiles/SnakeGame.dir/src/Game.cpp.o: ../src/Game.cpp \
   /usr/include/SFML/Window/Window.hpp \
   /usr/include/SFML/Window/WindowHandle.hpp \
   /usr/include/SFML/Window/WindowStyle.hpp \
+  ../include/Snake.h \
+  ../include/Renderer.h \
   /usr/include/SFML/Graphics.hpp \
   /usr/include/SFML/Graphics/BlendMode.hpp \
   /usr/include/SFML/Graphics/Export.hpp \
@@ -1376,6 +1378,8 @@ CMakeFiles/SnakeGame.dir/src/main.cpp.o: ../src/main.cpp \
   /usr/include/SFML/Window/Window.hpp \
   /usr/include/SFML/Window/WindowHandle.hpp \
   /usr/include/SFML/Window/WindowStyle.hpp \
+  ../include/Snake.h \
+  ../include/Renderer.h \
   /usr/include/SFML/Graphics.hpp \
   /usr/include/SFML/Graphics/BlendMode.hpp \
   /usr/include/SFML/Graphics/Export.hpp \
@@ -1414,12 +1418,6 @@ CMakeFiles/SnakeGame.dir/src/main.cpp.o: ../src/main.cpp \
 
 
 ../src/Snake.cpp:
-
-../src/main.cpp:
-
-../include/Snake.h:
-
-../include/Renderer.h:
 
 ../src/Renderer.cpp:
 
@@ -1474,6 +1472,12 @@ CMakeFiles/SnakeGame.dir/src/main.cpp.o: ../src/main.cpp \
 /usr/include/SFML/Graphics/BlendMode.hpp:
 
 /usr/include/SFML/Graphics.hpp:
+
+../include/Renderer.h:
+
+../src/main.cpp:
+
+../include/Snake.h:
 
 /usr/include/SFML/Window/WindowStyle.hpp:
 
